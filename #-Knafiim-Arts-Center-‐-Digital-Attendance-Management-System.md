@@ -3,9 +3,9 @@
 ## Team Submission
 **Team Members:**
 - Numan Alsharabati
-- Mahmoud muhammad
-- Muneer Asilla
-- Saja AbuAishea
+- Mahmoud Muhammad
+- Muneer Esalih
+- Saja AbuAisheh
 - Hamza Salhab
   
 ---
