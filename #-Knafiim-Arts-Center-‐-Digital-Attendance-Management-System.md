@@ -2,11 +2,11 @@
 
 ## Team Submission
 **Team Members:**
- Numan Alsharabati
- Mahmoud muhammad
- Muneer Asilla
- Saja AbuAishea
- Hamza Salhab
+- Numan Alsharabati
+- Mahmoud muhammad
+- Muneer Asilla
+- Saja AbuAishea
+- Hamza Salhab
   
 ---
 
@@ -18,13 +18,13 @@
 The center managed everything manually - attendance tracking, lesson scheduling, mentor hours, and reporting were all done on paper or basic spreadsheets. This made it impossible to track artist progress, generate insights, or create professional reports for funding organizations.
 
 ### The Solution
-We built a comprehensive Flutter mobile application with real-time attendance tracking, advanced analytics, and automated report generation to digitize and streamline all their operations[1][2].
+We built a comprehensive Flutter mobile application with real-time attendance tracking, advanced analytics, and automated report generation to digitize and streamline all their operations.
 
 ---
 
 ## 2. What We Learned as a Team
 
-Our team gained important technical insights during the project. We successfully implemented real-time data integration with Firestore that worked smoothly across all devices, while our responsive design adapted perfectly to phones, tablets, and desktop environments. State management with Riverpod provided us with clean and predictable data flow[1].
+Our team gained important technical insights during the project. We successfully implemented real-time data integration with Firestore that worked smoothly across all devices, while our responsive design adapted perfectly to phones, tablets, and desktop environments. State management with Riverpod provided us with clean and predictable data flow.
 
 We faced two unexpected challenges that became learning opportunities:
 
@@ -75,5 +75,4 @@ These proactive risk management approaches allowed us to deliver a robust and re
 - **Authentication:** Firebase Auth
 - **Platform Support:** iOS, Android, Web
 
-This project successfully transformed Knafiim Arts Center's operations from manual processes to a fully digital, scalable solution that serves over 120 artists and 16 mentors efficiently[1][2].
-
+This project successfully transformed Knafiim Arts Center's operations from manual processes to a fully digital, scalable solution that serves over 120 artists and 16 mentors efficiently.
